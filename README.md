@@ -11,4 +11,4 @@ Senior fullstack engineer · Python/FastAPI + React/Next.js · ~5 years · agent
 
 ### Own product
 
-- **TarotMeow** (2024–now) — AI tarot readings in a Telegram Mini App, built and run solo: 1,500+ users · [tarotmeow.ru](https://tarotmeow.ru)
+- **Tarot Meow** (2024–now) — AI tarot readings in a Telegram Mini App, built and run solo: 1,500+ users · [tarotmeow.ru](https://tarotmeow.ru)
